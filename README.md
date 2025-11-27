@@ -283,7 +283,7 @@ if (monthDifference < 0 ||
 
 ---
 
-## 📚 References
+## References
 
 ### Official Documentation
 
@@ -310,7 +310,7 @@ if (monthDifference < 0 ||
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 1. Clone this repository or download the project files
 2. Navigate to the project directory
@@ -322,7 +322,7 @@ No build process, no server, no installation required!
 
 ---
 
-## 💡 What I Learned
+## What I Learned
 
 Through this capstone project, I gained practical experience with:
 
@@ -337,7 +337,7 @@ This project demonstrates how AI tools can accelerate learning new technologies 
 
 ---
 
-## 📄 License
+## License
 
 This project is created for educational purposes as part of the Moringa AI Capstone Project.
 
