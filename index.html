@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue.js Age Calculator</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="container">
+            <h1>Vue.js Age Calculator</h1>
+            
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="name">Your Name:</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        v-model="userName" 
+                        placeholder="Enter your name"
+                        @input="validateName"
+                    >
+                    <span v-if="nameError" class="error">{{ nameError }}</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input 
+                        type="date" 
+                        id="dob" 
+                        v-model="dateOfBirth"
+                        @change="validateDate"
+                    >
+                    <span v-if="dateError" class="error">{{ dateError }}</span>
+                </div>
+
+                <button @click="calculateAge" :disabled="!isFormValid">
+                    Calculate Age
+                </button>
+            </div>
+
+            <div v-if="showResult" class="result-section">
+                <h2>Hello {{ userName }}!</h2>
+                <p>You are {{ age }} years old</p>
+                <p v-if="isBirthdayToday" class="birthday-message">🎉 Happy Birthday! 🎉</p>
+            </div>
+
+            <div class="info-section">
+                <h3>About this Project</h3>
+                <p>This is a simple Vue.js application demonstrating:</p>
+                <ul>
+                    <li>Data binding with v-model</li>
+                    <li>Event handling with @click and @input</li>
+                    <li>Conditional rendering with v-if</li>
+                    <li>Computed properties</li>
+                    <li>Form validation</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
