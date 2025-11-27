@@ -119,22 +119,3 @@ button:disabled {
     from { transform: scale(1); }
     to { transform: scale(1.1); }
 }
-
-.info-section {
-    border-top: 1px solid #eee;
-    padding-top: 20px;
-}
-
-.info-section h3 {
-    color: #333;
-    margin-bottom: 15px;
-}
-
-.info-section ul {
-    list-style-position: inside;
-    color: #666;
-}
-
-.info-section li {
-    margin-bottom: 8px;
-}
